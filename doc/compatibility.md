@@ -73,6 +73,13 @@ The table below illustrates the compatibility between the Player Settings of the
 | textColor                 |:heavy_check_mark: |
 | backgroundColor           |:heavy_check_mark: |
 | iconColor                 |:heavy_check_mark: |
+| theme                     |:heavy_check_mark: |
+| radius                    |:heavy_check_mark: |
+| accentColor               |:heavy_check_mark: |
+| accentTextColor           |:heavy_check_mark: |
+| lightTheme                |:heavy_check_mark: |
+| darkTheme                 |:heavy_check_mark: |
+| videoTheme                |:heavy_check_mark: |
 | highlightColor            |-                  |
 | logoIconEnabled           |:heavy_check_mark: |
 | highlightSections         |-                  |

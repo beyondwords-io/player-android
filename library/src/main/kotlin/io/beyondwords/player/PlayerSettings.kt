@@ -67,6 +67,13 @@ data class PlayerSettings(
     var textColor: String? = null,
     var backgroundColor: String? = null,
     var iconColor: String? = null,
+    var theme: String? = null,
+    var radius: Float? = null,
+    var accentColor: String? = null,
+    var accentTextColor: String? = null,
+    var lightTheme: Theme? = null,
+    var darkTheme: Theme? = null,
+    var videoTheme: VideoTheme? = null,
     var logoIconEnabled: Boolean? = null,
     var currentSegment: Segment? = null,
     var loadedMedia: Media? = null,
@@ -83,6 +90,27 @@ data class PlayerSettings(
         var playlistId: Int? = null,
         var sourceId: String? = null,
         var sourceUrl: String? = null,
+    )
+
+    data class Theme(
+        var backgroundColor: String? = null,
+        var textColor: String? = null,
+        var secondaryTextColor: String? = null,
+        var iconColor: String? = null,
+        var subtleColor: String? = null,
+        var linkColor: String? = null,
+        var highlightColor: String? = null,
+        var wordHighlightColor: String? = null,
+        var agentColor: String? = null,
+        var accentColor: String? = null,
+        var accentTextColor: String? = null,
+    )
+
+    data class VideoTheme(
+        var backgroundColor: String? = null,
+        var textColor: String? = null,
+        var iconColor: String? = null,
+        var subtleColor: String? = null,
     )
 
     data class VideoSize(

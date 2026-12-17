@@ -464,6 +464,34 @@ class PlayerView @JvmOverloads constructor(
         setProp("player.iconColor", iconColor)
     }
 
+    fun setTheme(theme: String) {
+        setProp("player.theme", theme)
+    }
+
+    fun setRadius(radius: Float) {
+        setProp("player.radius", radius)
+    }
+
+    fun setAccentColor(accentColor: String) {
+        setProp("player.accentColor", accentColor)
+    }
+
+    fun setAccentTextColor(accentTextColor: String) {
+        setProp("player.accentTextColor", accentTextColor)
+    }
+
+    fun setLightTheme(lightTheme: PlayerSettings.Theme) {
+        setProp("player.lightTheme", lightTheme)
+    }
+
+    fun setDarkTheme(darkTheme: PlayerSettings.Theme) {
+        setProp("player.darkTheme", darkTheme)
+    }
+
+    fun setVideoTheme(videoTheme: PlayerSettings.VideoTheme) {
+        setProp("player.videoTheme", videoTheme)
+    }
+
     fun setLogoIconEnabled(logoIconEnabled: Boolean) {
         setProp("player.logoIconEnabled", logoIconEnabled)
     }
