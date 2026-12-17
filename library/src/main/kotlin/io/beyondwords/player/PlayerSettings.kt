@@ -19,6 +19,7 @@ data class PlayerSettings(
     var playerStyle: String? = null,
     var playerTitle: String? = null,
     var callToAction: String? = null,
+    var playerLanguage: String? = null,
     var skipButtonStyle: String? = null,
     var playlistStyle: String? = null,
     var playlistToggle: String? = null,

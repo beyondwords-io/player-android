@@ -272,6 +272,10 @@ class PlayerView @JvmOverloads constructor(
         setProp("player.callToAction", callToAction)
     }
 
+    fun setPlayerLanguage(playerLanguage: String) {
+        setProp("player.playerLanguage", playerLanguage)
+    }
+
     fun setSkipButtonStyle(skipButtonStyle: String) {
         setProp("player.skipButtonStyle", skipButtonStyle)
     }

@@ -17,6 +17,7 @@ The table below illustrates the compatibility between the Player Settings of the
 | playerStyle               |:heavy_check_mark: |
 | playerTitle               |:heavy_check_mark: |
 | callToAction              |:heavy_check_mark: |
+| playerLanguage            |:heavy_check_mark: |
 | skipButtonStyle           |:heavy_check_mark: |
 | playlistStyle             |:heavy_check_mark: |
 | playlistToggle            |:heavy_check_mark: |
