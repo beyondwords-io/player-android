@@ -320,6 +320,10 @@ class PlayerView @JvmOverloads constructor(
         setProp("player.outroPlaybackMode", outroPlaybackMode)
     }
 
+    fun setPauseBetweenMedia(pauseBetweenMedia: Int) {
+        setProp("player.pauseBetweenMedia", pauseBetweenMedia)
+    }
+
     fun setAdverts(adverts: List<PlayerSettings.Advert>) {
         setProp("player.adverts", adverts)
     }
