@@ -300,6 +300,26 @@ class PlayerView @JvmOverloads constructor(
         setProp("player.playerLanguage", playerLanguage)
     }
 
+    fun setAccessCtaText(accessCtaText: String) {
+        setProp("player.accessCtaText", accessCtaText)
+    }
+
+    fun setAccessCtaUrl(accessCtaUrl: String) {
+        setProp("player.accessCtaUrl", accessCtaUrl)
+    }
+
+    fun setInfoText(infoText: String) {
+        setProp("player.infoText", infoText)
+    }
+
+    fun setDisclosureText(disclosureText: String) {
+        setProp("player.disclosureText", disclosureText)
+    }
+
+    fun setDisclosureLink(disclosureLink: String) {
+        setProp("player.disclosureLink", disclosureLink)
+    }
+
     fun setSkipButtonStyle(skipButtonStyle: String) {
         setProp("player.skipButtonStyle", skipButtonStyle)
     }

@@ -23,6 +23,11 @@ The table below illustrates the compatibility between the Player Settings of the
 | titleEnabled              |:heavy_check_mark: |
 | callToAction              |:heavy_check_mark: |
 | playerLanguage            |:heavy_check_mark: |
+| accessCtaText             |:heavy_check_mark: |
+| accessCtaUrl              |:heavy_check_mark: |
+| infoText                  |:heavy_check_mark: |
+| disclosureText            |:heavy_check_mark: |
+| disclosureLink            |:heavy_check_mark: |
 | skipButtonStyle           |:heavy_check_mark: |
 | playlistStyle             |:heavy_check_mark: |
 | playlistToggle            |:heavy_check_mark: |
