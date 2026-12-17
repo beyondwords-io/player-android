@@ -320,6 +320,54 @@ class PlayerView @JvmOverloads constructor(
         setProp("player.disclosureLink", disclosureLink)
     }
 
+    fun setAgentId(agentId: String) {
+        setProp("player.agentId", agentId)
+    }
+
+    fun setAgentName(agentName: String) {
+        setProp("player.agentName", agentName)
+    }
+
+    fun setAgentAvatar(agentAvatar: String) {
+        setProp("player.agentAvatar", agentAvatar)
+    }
+
+    fun setAgentColor(agentColor: String) {
+        setProp("player.agentColor", agentColor)
+    }
+
+    fun setAgentPlaceholder(agentPlaceholder: String) {
+        setProp("player.agentPlaceholder", agentPlaceholder)
+    }
+
+    fun setAgentCtaText(agentCtaText: String) {
+        setProp("player.agentCtaText", agentCtaText)
+    }
+
+    fun setAgentCtaUrl(agentCtaUrl: String) {
+        setProp("player.agentCtaUrl", agentCtaUrl)
+    }
+
+    fun setAgentQuestionsLimit(agentQuestionsLimit: Int) {
+        setProp("player.agentQuestionsLimit", agentQuestionsLimit)
+    }
+
+    fun setAgentVoice(agentVoice: Boolean) {
+        setProp("player.agentVoice", agentVoice)
+    }
+
+    fun setAgentVoiceSecondsLimit(agentVoiceSecondsLimit: Int) {
+        setProp("player.agentVoiceSecondsLimit", agentVoiceSecondsLimit)
+    }
+
+    fun setShortcuts(shortcuts: List<String>) {
+        setProp("player.shortcuts", shortcuts)
+    }
+
+    fun setShowAgentWithoutContent(showAgentWithoutContent: Boolean) {
+        setProp("player.showAgentWithoutContent", showAgentWithoutContent)
+    }
+
     fun setSkipButtonStyle(skipButtonStyle: String) {
         setProp("player.skipButtonStyle", skipButtonStyle)
     }
