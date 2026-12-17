@@ -268,6 +268,18 @@ class PlayerView @JvmOverloads constructor(
         callFunction("setPlayerStyle", listOf(playerStyle))
     }
 
+    fun setVideo(video: Boolean) {
+        setProp("player.video", video)
+    }
+
+    fun setEmbedMode(embedMode: String) {
+        setProp("player.embedMode", embedMode)
+    }
+
+    fun setVariants(variants: List<String>) {
+        setProp("player.variants", variants)
+    }
+
     fun setPlayerTitle(playerTitle: String) {
         setProp("player.playerTitle", playerTitle)
     }

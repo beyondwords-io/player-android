@@ -15,6 +15,10 @@ The table below illustrates the compatibility between the Player Settings of the
 | loadContentAs             |:heavy_check_mark: |
 | showUserInterface         |:heavy_check_mark: |
 | playerStyle               |:heavy_check_mark: |
+| video                     |:heavy_check_mark: |
+| embedMode                 |:heavy_check_mark: |
+| widgetEmbedMode           |-                 |
+| variants                  |:heavy_check_mark: |
 | playerTitle               |:heavy_check_mark: |
 | titleEnabled              |:heavy_check_mark: |
 | callToAction              |:heavy_check_mark: |
