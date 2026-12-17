@@ -240,6 +240,14 @@ class PlayerView @JvmOverloads constructor(
         setProp("player.segmentLimit", segmentLimit)
     }
 
+    fun setAuthProvider(authProvider: String) {
+        setProp("player.authProvider", authProvider)
+    }
+
+    fun setAuthToken(authToken: String) {
+        setProp("player.authToken", authToken)
+    }
+
     fun setPlaylist(playlist: List<PlayerSettings.Identifier>) {
         setProp("player.playlist", playlist)
     }
