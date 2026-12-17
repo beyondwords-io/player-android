@@ -16,6 +16,7 @@ The table below illustrates the compatibility between the Player Settings of the
 | showUserInterface         |:heavy_check_mark: |
 | playerStyle               |:heavy_check_mark: |
 | playerTitle               |:heavy_check_mark: |
+| titleEnabled              |:heavy_check_mark: |
 | callToAction              |:heavy_check_mark: |
 | playerLanguage            |:heavy_check_mark: |
 | skipButtonStyle           |:heavy_check_mark: |

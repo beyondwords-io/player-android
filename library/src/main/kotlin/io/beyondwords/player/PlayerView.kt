@@ -264,6 +264,10 @@ class PlayerView @JvmOverloads constructor(
         setProp("player.playerTitle", playerTitle)
     }
 
+    fun setTitleEnabled(titleEnabled: Boolean) {
+        setProp("player.titleEnabled", titleEnabled)
+    }
+
     fun setCurrentSegment(segmentMarker: String? = null, segmentXPath: String? = null, segmentMD5: String? = null) {
         callFunction("setCurrentSegment", listOf(segmentMarker, segmentXPath, segmentMD5))
     }

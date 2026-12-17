@@ -18,6 +18,7 @@ data class PlayerSettings(
     var showUserInterface: Boolean? = null,
     var playerStyle: String? = null,
     var playerTitle: String? = null,
+    var titleEnabled: Boolean? = null,
     var callToAction: String? = null,
     var playerLanguage: String? = null,
     var skipButtonStyle: String? = null,
