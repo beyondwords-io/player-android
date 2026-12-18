@@ -9,6 +9,12 @@
         <item>standard</item>
         <item>large</item>
         <item>video</item>
+        <item>default</item>
+    </string-array>
+    <string-array name="embed_mode_items">
+        <item>audio</item>
+        <item>audio-agent</item>
+        <item>agent</item>
     </string-array>
     <string-array name="skip_button_style_items">
         <item>auto</item>

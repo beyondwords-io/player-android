@@ -240,6 +240,14 @@ class PlayerView @JvmOverloads constructor(
         setProp("player.segmentLimit", segmentLimit)
     }
 
+    fun setAuthProvider(authProvider: String) {
+        setProp("player.authProvider", authProvider)
+    }
+
+    fun setAuthToken(authToken: String) {
+        setProp("player.authToken", authToken)
+    }
+
     fun setPlaylist(playlist: List<PlayerSettings.Identifier>) {
         setProp("player.playlist", playlist)
     }
@@ -260,8 +268,24 @@ class PlayerView @JvmOverloads constructor(
         callFunction("setPlayerStyle", listOf(playerStyle))
     }
 
+    fun setVideo(video: Boolean) {
+        setProp("player.video", video)
+    }
+
+    fun setEmbedMode(embedMode: String) {
+        setProp("player.embedMode", embedMode)
+    }
+
+    fun setVariants(variants: List<String>) {
+        setProp("player.variants", variants)
+    }
+
     fun setPlayerTitle(playerTitle: String) {
         setProp("player.playerTitle", playerTitle)
+    }
+
+    fun setTitleEnabled(titleEnabled: Boolean) {
+        setProp("player.titleEnabled", titleEnabled)
     }
 
     fun setCurrentSegment(segmentMarker: String? = null, segmentXPath: String? = null, segmentMD5: String? = null) {
@@ -270,6 +294,78 @@ class PlayerView @JvmOverloads constructor(
 
     fun setCallToAction(callToAction: String) {
         setProp("player.callToAction", callToAction)
+    }
+
+    fun setPlayerLanguage(playerLanguage: String) {
+        setProp("player.playerLanguage", playerLanguage)
+    }
+
+    fun setAccessCtaText(accessCtaText: String) {
+        setProp("player.accessCtaText", accessCtaText)
+    }
+
+    fun setAccessCtaUrl(accessCtaUrl: String) {
+        setProp("player.accessCtaUrl", accessCtaUrl)
+    }
+
+    fun setInfoText(infoText: String) {
+        setProp("player.infoText", infoText)
+    }
+
+    fun setDisclosureText(disclosureText: String) {
+        setProp("player.disclosureText", disclosureText)
+    }
+
+    fun setDisclosureLink(disclosureLink: String) {
+        setProp("player.disclosureLink", disclosureLink)
+    }
+
+    fun setAgentId(agentId: String) {
+        setProp("player.agentId", agentId)
+    }
+
+    fun setAgentName(agentName: String) {
+        setProp("player.agentName", agentName)
+    }
+
+    fun setAgentAvatar(agentAvatar: String) {
+        setProp("player.agentAvatar", agentAvatar)
+    }
+
+    fun setAgentColor(agentColor: String) {
+        setProp("player.agentColor", agentColor)
+    }
+
+    fun setAgentPlaceholder(agentPlaceholder: String) {
+        setProp("player.agentPlaceholder", agentPlaceholder)
+    }
+
+    fun setAgentCtaText(agentCtaText: String) {
+        setProp("player.agentCtaText", agentCtaText)
+    }
+
+    fun setAgentCtaUrl(agentCtaUrl: String) {
+        setProp("player.agentCtaUrl", agentCtaUrl)
+    }
+
+    fun setAgentQuestionsLimit(agentQuestionsLimit: Int) {
+        setProp("player.agentQuestionsLimit", agentQuestionsLimit)
+    }
+
+    fun setAgentVoice(agentVoice: Boolean) {
+        setProp("player.agentVoice", agentVoice)
+    }
+
+    fun setAgentVoiceSecondsLimit(agentVoiceSecondsLimit: Int) {
+        setProp("player.agentVoiceSecondsLimit", agentVoiceSecondsLimit)
+    }
+
+    fun setShortcuts(shortcuts: List<String>) {
+        setProp("player.shortcuts", shortcuts)
+    }
+
+    fun setShowAgentWithoutContent(showAgentWithoutContent: Boolean) {
+        setProp("player.showAgentWithoutContent", showAgentWithoutContent)
     }
 
     fun setSkipButtonStyle(skipButtonStyle: String) {
@@ -310,6 +406,10 @@ class PlayerView @JvmOverloads constructor(
 
     fun setOutroPlaybackMode(outroPlaybackMode: String) {
         setProp("player.outroPlaybackMode", outroPlaybackMode)
+    }
+
+    fun setPauseBetweenMedia(pauseBetweenMedia: Int) {
+        setProp("player.pauseBetweenMedia", pauseBetweenMedia)
     }
 
     fun setAdverts(adverts: List<PlayerSettings.Advert>) {
@@ -362,6 +462,34 @@ class PlayerView @JvmOverloads constructor(
 
     fun setIconColor(iconColor: String) {
         setProp("player.iconColor", iconColor)
+    }
+
+    fun setTheme(theme: String) {
+        setProp("player.theme", theme)
+    }
+
+    fun setRadius(radius: Float) {
+        setProp("player.radius", radius)
+    }
+
+    fun setAccentColor(accentColor: String) {
+        setProp("player.accentColor", accentColor)
+    }
+
+    fun setAccentTextColor(accentTextColor: String) {
+        setProp("player.accentTextColor", accentTextColor)
+    }
+
+    fun setLightTheme(lightTheme: PlayerSettings.Theme) {
+        setProp("player.lightTheme", lightTheme)
+    }
+
+    fun setDarkTheme(darkTheme: PlayerSettings.Theme) {
+        setProp("player.darkTheme", darkTheme)
+    }
+
+    fun setVideoTheme(videoTheme: PlayerSettings.VideoTheme) {
+        setProp("player.videoTheme", videoTheme)
     }
 
     fun setLogoIconEnabled(logoIconEnabled: Boolean) {

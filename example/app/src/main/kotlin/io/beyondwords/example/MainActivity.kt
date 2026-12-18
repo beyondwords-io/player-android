@@ -21,6 +21,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var playlistIdInput: TextInputEditText
     private lateinit var skipButtonStyleInput: AutoCompleteTextView
     private lateinit var playerStyleInput: AutoCompleteTextView
+    private lateinit var embedModeInput: AutoCompleteTextView
     private lateinit var loadButton: AppCompatButton
     private lateinit var playbackFromSegmentsRecyclerButton: AppCompatButton
     private lateinit var playbackFromSegmentsButton: AppCompatButton
@@ -39,6 +40,7 @@ class MainActivity : AppCompatActivity() {
         playlistIdInput = findViewById(R.id.playlist_id_input)
         skipButtonStyleInput = findViewById(R.id.skip_button_style_input)
         playerStyleInput = findViewById(R.id.player_style_input)
+        embedModeInput = findViewById(R.id.embed_mode_input)
         loadButton = findViewById(R.id.load_button)
 
         playbackFromSegmentsRecyclerButton = findViewById(R.id.playback_from_segments_recycler_button)
@@ -85,7 +87,8 @@ class MainActivity : AppCompatActivity() {
                 sourceId = sourceIdInput.text.toString(),
                 playlistId = playlistIdInput.text.toString().toIntOrNull(),
                 skipButtonStyle = skipButtonStyleInput.text.toString(),
-                playerStyle = playerStyleInput.text.toString()
+                playerStyle = playerStyleInput.text.toString(),
+                embedMode = embedModeInput.text.toString()
             )
             when (playerUIInput.text.toString()) {
                 "default" -> {
@@ -127,6 +130,7 @@ class MainActivity : AppCompatActivity() {
                 putString("playlistIdInput", playlistIdInput.text.toString())
                 putString("skipButtonStyleInput", skipButtonStyleInput.text.toString())
                 putString("playerStyleInput", playerStyleInput.text.toString())
+                putString("embedModeInput", embedModeInput.text.toString())
                 apply()
             }
         }
@@ -141,6 +145,7 @@ class MainActivity : AppCompatActivity() {
             playlistIdInput.setText(it.getString("playlistIdInput", ""))
             skipButtonStyleInput.setText(it.getString("skipButtonStyleInput", "auto"), false)
             playerStyleInput.setText(it.getString("playerStyleInput", "standard"), false)
+            embedModeInput.setText(it.getString("embedModeInput", "auto"), false)
         }
     }
 }
